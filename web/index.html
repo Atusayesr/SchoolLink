@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10233f"><title>SchoolLink | School Management</title><link rel="stylesheet" href="styles.css"></head>
+<body><div id="loginView" class="login-wrap"><section class="login-card">
+<div class="brand-mark">S</div><p class="eyebrow">SCHOOL MANAGEMENT SYSTEM</p><h1>Welcome to SchoolLink</h1><p class="muted">Sign in to continue to your school portal.</p>
+<form id="loginForm"><label>Login as<select id="role" required><option value="admin">Administrator</option><option value="lecturer">Lecturer</option><option value="student">Student</option></select></label>
+<label>Email address<input id="email" type="email" placeholder="name@school.edu" required></label>
+<label>Password<input id="password" type="password" placeholder="Enter your password" required></label>
+<button class="primary full" type="submit">Sign in</button><p id="loginError" class="error"></p></form>
+<p class="small muted">Starter demo: admin@school.test / School@123</p></section></div>
+<div id="appView" class="app hidden"><aside class="sidebar"><div class="side-brand"><span class="brand-mark">S</span><b>SchoolLink</b></div><div id="sideUser" class="side-user"></div><nav id="nav"></nav><button id="logout" class="logout">↪ Sign out</button></aside>
+<main class="main"><header class="topbar"><div><p class="eyebrow">SCHOOL PORTAL</p><h1 id="pageTitle">Dashboard</h1></div><div class="avatar" id="avatar">U</div></header>
+<div id="content"></div><footer>SchoolLink · Development starter</footer></main></div><script src="app.js"></script></body></html>

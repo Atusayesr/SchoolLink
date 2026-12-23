@@ -1,0 +1,15 @@
+plugins { id 'com.android.application'; id 'org.jetbrains.kotlin.android' }
+android {
+    namespace 'mw.schoollink.app'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'mw.schoollink.app'
+        minSdk 26
+        targetSdk 35
+        versionCode 1
+        versionName '0.1.0'
+        // Change to your hosted URL or your computer's LAN IP for phone testing.
+        buildConfigField 'String', 'SERVER_URL', '"http://10.0.2.2:3000"'
+    }
+    buildFeatures { buildConfig true }
+}
