@@ -13,3 +13,12 @@ android {
     }
     buildFeatures { buildConfig true }
 }
+compileOptions{
+    sourceCompatibility
+    JavaVersion.Version_17
+    targetCompatibility
+    JavaVersion.Version_17
+}
+kotlinOptions{
+    jvmTarget ='17'
+}
